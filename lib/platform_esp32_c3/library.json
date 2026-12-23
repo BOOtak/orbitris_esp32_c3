@@ -1,0 +1,8 @@
+{
+  "name": "platform_esp32_c3",
+  "version": "0.1.0",
+  "description": "Platform implementation for ESP32 C3",
+  "build": {
+    "srcDir": "src"
+  }
+}
